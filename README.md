@@ -2,6 +2,10 @@
 
 A fast, static, mobile-first redesign for Chambers Electric LLC using its public business information, logo and project photography.
 
+## Live website
+
+[View the deployed Chambers Electric website](https://squarerex.github.io/chamberselec/)
+
 ## Deploy
 
 No build step or runtime dependencies are required. Publish the repository root through GitHub Pages or any static host.
